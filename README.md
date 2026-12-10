@@ -1,5 +1,17 @@
 <div align="center">
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=36&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&repeat=false&lines=Jair+Rodrigues" alt="Jair Rodrigues" />
+
+<p>
+  <a href="https://www.linkedin.com/in/jairodrigues/" target="_blank">LinkedIn</a>
+  •
+  <a href="mailto:jairodrigues99@gmail.com">Email</a>
+</p>
+</div>
+
+<!--
+<div align="center">
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Jair%20Rodrigues&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Computer%20Engineering&descAlignY=56&descSize=16&descAlign=50" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=60&lines=Mobile+%C2%B7+Web+%C2%B7+CLI+%C2%B7+AI+%C2%B7+Systems;Flutter+%C2%B7+Go+%C2%B7+Python+%C2%B7+Java+%C2%B7+React" alt="Typing SVG" />
@@ -163,3 +175,4 @@ Driver-side companion for the Mobus system — shares vehicle location in real t
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58A6FF,100:0D1117&height=120&section=footer"/>
 
 </div>
+-->
