@@ -121,12 +121,24 @@ Driver-side companion for the Mobus system — shares vehicle location in real t
 
 <div align="center">
 
-<img height="175em" src="https://github-readme-stats.vercel.app/api?username=JairRodrigue&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-<img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JairRodrigue&layout=compact&langs_count=7&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JairRodrigue&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=JairRodrigue&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=JairRodrigue&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JairRodrigue&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=JairRodrigue&layout=compact&langs_count=7&theme=default&hide_border=true"/>
+  <img height="175em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=JairRodrigue&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
+</picture>
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=JairRodrigue&theme=tokyonight&hide_border=true&background=0D1117" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JairRodrigue&theme=tokyonight&hide_border=true"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=JairRodrigue&theme=default&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=JairRodrigue&theme=tokyonight&hide_border=true"/>
+</picture>
 
 </div>
 
@@ -135,7 +147,13 @@ Driver-side companion for the Mobus system — shares vehicle location in real t
 ## Activity
 
 <div align="center">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairRodrigue&theme=tokyonight" width="100%"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairRodrigue&theme=tokyonight"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairRodrigue&theme=github"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairRodrigue&theme=tokyonight" width="100%"/>
+</picture>
+
 </div>
 
 ---
