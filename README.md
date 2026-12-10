@@ -18,7 +18,7 @@
 
 ## About
 
-Computer Science student who builds across the full stack — from AI-powered CLI tools and real-time mobile apps to web platforms and system-level projects. I'm drawn to problems that benefit from multiple disciplines at once.
+Computer Engineering student who builds across the full stack — from AI-powered CLI tools and real-time mobile apps to web platforms and system-level projects. I'm drawn to problems that benefit from multiple disciplines at once.
 
 ---
 
