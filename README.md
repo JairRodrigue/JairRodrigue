@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Jair%20Rodrigues&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Computer%20Science&descAlignY=56&descSize=16&descAlign=50" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=200&section=header&text=Jair%20Rodrigues&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%7C%20Builder%20%7C%20Computer%20Engineering&descAlignY=56&descSize=16&descAlign=50" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=700&height=60&lines=Mobile+%C2%B7+Web+%C2%B7+CLI+%C2%B7+AI+%C2%B7+Systems;Flutter+%C2%B7+Go+%C2%B7+Python+%C2%B7+Java+%C2%B7+React" alt="Typing SVG" />
 
