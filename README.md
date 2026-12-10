@@ -135,7 +135,7 @@ Driver-side companion for the Mobus system — shares vehicle location in real t
 ## Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=JairRodrigue&theme=tokyo-night&bg_color=0D1117&hide_border=true" width="100%"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=JairRodrigue&theme=tokyonight" width="100%"/>
 </div>
 
 ---
